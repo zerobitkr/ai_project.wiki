@@ -36,12 +36,8 @@
 
 |기간|목표|산출물|
 |---|---|---|
-|10/4~10/31|Dataset 수집|Linux kernel Log
-Android platform Log
-문제 해결 Labeling
-|
-|내용 5|내용 6|내용 7|
-|내용 9|내용 10|내용 11|
+|10/4~10/31|Dataset 수집|Linux kernel Log<br>Android platform Log<br>문제 해결 Labeling|
+|11/1~12/1|AI System 개발|AI Model <br>    - 기존 Accuracy보다 높은 수준 달성 <br>    - Model Optimization|
 
 
 
