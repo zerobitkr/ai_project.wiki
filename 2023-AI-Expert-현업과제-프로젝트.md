@@ -1,8 +1,8 @@
-1.	프로젝트 주제
+### 1.	프로젝트 주제
 > Classification from SW Defect Log
 
 
-2.	조구성
+# 2.	조구성
 > 조장: 김은기 (S.LSI사업부 SW Engineering팀)
 > 조원: 권용주 (SAIT Machine Learning TU)
 
