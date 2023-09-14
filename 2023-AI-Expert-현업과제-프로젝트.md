@@ -1,17 +1,17 @@
 1.	프로젝트 주제
-> * Classification from SW Defect Log
+> Classification from SW Defect Log
 
 2.	조구성
-> * 조장: 김은기 (S.LSI사업부 SW Engineering팀)
-> * 조원: 권용주 (SAIT Machine Learning TU)
+> 조장: 김은기 (S.LSI사업부 SW Engineering팀)
+> 조원: 권용주 (SAIT Machine Learning TU)
 
 3.	프로젝트 소개
-> * Galaxy Smart phone에서 사용하는 SoC인 Exynos에는 ARM Core 뿐 아니라 Memory controller, GPU, NPU, display controller, Storage controller 등등 수많은 IP들이 집적되어 있습니다. 그 HW IP들을 제어하는 SW를 수십 개 조직에서 분담 개발하여 Exynos SW를 완성합니다. Exynos HW의 안정성과 SW의 품질을 높이기 위해 개발 단계에서는 끊임없는 시험을 하고 문제 발생에 대해 해결하는 것을 반복합니다. 반복되는 시험과 해결 사이에는 문제 분석과 담당자 선정이 필요한데, 현재 사람이 수행하고 있습니다. 이 문제 분석과 담당자 선정에 AI를 적용하여 빠르고 정확하게 이루어진다면 문제 해결이 빨라질 것으로 기대하고 있습니다. 
+> Galaxy Smart phone에서 사용하는 SoC인 Exynos에는 ARM Core 뿐 아니라 Memory controller, GPU, NPU, display controller, Storage controller 등등 수많은 IP들이 집적되어 있습니다. 그 HW IP들을 제어하는 SW를 수십 개 조직에서 분담 개발하여 Exynos SW를 완성합니다. Exynos HW의 안정성과 SW의 품질을 높이기 위해 개발 단계에서는 끊임없는 시험을 하고 문제 발생에 대해 해결하는 것을 반복합니다. 반복되는 시험과 해결 사이에는 문제 분석과 담당자 선정이 필요한데, 현재 사람이 수행하고 있습니다. 이 문제 분석과 담당자 선정에 AI를 적용하여 빠르고 정확하게 이루어진다면 문제 해결이 빨라질 것으로 기대하고 있습니다. 
 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.anandtech.com%2Fshow%2F9330%2Fexynos-7420-deep-dive%2F2&psig=AOvVaw2hJoTQG1bXasSHt2D2Z2g5&ust=1694744196614000&source=images&cd=vfe&opi=89978449&ved=0CBAQjRxqFwoTCLC7s6CEqYEDFQAAAAAdAAAAABBm)
+![](https://images.anandtech.com/doci/9330/7420-logical_logo.png)
 
-
-
+4.	기존 방식의 문제점
+> Exynos HW와 SW를 완성하기 위해 수많은 SW Test를 매일 시험하고 문제 해결을 반복하고 있습니다. 문제 해결 과정을 간략히 표현하면 아래와 같습니다. 이때 문제가 되는 부분은 [분석자 Log 분석]입니다. [분석자 Log 분석]이 소수의 사람이 경험에 의해 진행되고 있어 문제 해결 지연을 유발하는 경우가 있습니다. 하루에도 수십건의 문제가 발생하고 있으므로 위 문제 해결 지연은 업무 효율을 저하시키는 요인이 됩니다. 
 
 
 
