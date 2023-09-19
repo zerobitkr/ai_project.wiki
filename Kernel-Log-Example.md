@@ -1,3 +1,5 @@
+reference from [https://www.imx6rex.com/software/imx6-rex-kernel-boot-logs-dmesg-examples/](https://www.imx6rex.com/software/imx6-rex-kernel-boot-logs-dmesg-examples/)
+
 ```
 Bytes transferred = 3850796 (3ac22c hex)
 ## Booting kernel from Legacy Image at 10800000 ...
