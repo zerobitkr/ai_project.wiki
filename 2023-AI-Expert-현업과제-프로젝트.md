@@ -19,6 +19,8 @@
 
 ![image](https://github.com/zerobitkr/ai_project/assets/128974186/052751de-ba2f-494d-a991-72ca4c108c9b)
 
+![image](https://github.com/zerobitkr/ai_project/assets/128974186/2ca442b3-cae7-4e04-91ed-da90818e0a9e)
+
 > [분석자 Log 분석]의 구체적인 문제 요인은 아래와 같습니다. 
    * 분석자가 업무 시간이 아니거나 분석업무가 몰리는 경우 Log 분석 자체가 지연
    * 부정확한 분석으로 담당자 선정이 틀린 경우 [담당자 재할당] 추가 진행 
