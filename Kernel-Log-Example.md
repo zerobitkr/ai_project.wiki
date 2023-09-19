@@ -1,3 +1,4 @@
+'''
 Bytes transferred = 3850796 (3ac22c hex)
 ## Booting kernel from Legacy Image at 10800000 ...
    Image Name:   Linux-3.0.35-2666-gbdde708-g71b4
@@ -272,3 +273,4 @@ Welcome to Linaro 13.08 (GNU/Linux 3.0.35-2666-gbdde708-g71b4f8c armv7l)
  
  * Documentation:  https://wiki.linaro.org/
 root@linaro-alip:~#
+'''
