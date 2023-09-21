@@ -1,6 +1,6 @@
 
 # 1. 프로젝트 주제
-## Classification from SW Defect Log
+> Classification from SW Defect Log
 
 
 # 2. 조구성
