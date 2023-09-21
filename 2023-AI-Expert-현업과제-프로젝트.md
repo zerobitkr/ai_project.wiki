@@ -46,17 +46,14 @@
    * IP담당자 할당이 틀린 경우 다른 IP담당자로 재할당 해야 하므로 그만큼 문제 해결이 지연됨
 
 # 7. Project Task
-> Dataset 수집 자동화
-   * 
-|---|---|---|
-|Data|Defect 발생 후 Kernel Log 와 Android platform Log|하루 수십 건
-|Label|Defect
-
->  
+> Dataset 수집 및 자동화 구축
+   * IP-담당자 Mapping Table 입수
+   * 기존 누적되어 있는 Defect JIRA로 부터 Data 수집
+      -  
 
 # 8. 주요 Milestone
 
-|기간|목표|산출물|
+|목표|기간|해야 할일| 산출물|
 |---|---|---|
-|10/4~10/31|Dataset 수집|Linux kernel Log<br>Android platform Log<br>문제 해결 Labeling|
+|Dataset 수집 및 자동화 구축|10/4~10/31|*IP-담당자 Mapping Table 입수<br>* 기존 누적되어 있는 Defect JIRA로 부터 Data 수집|*IP-담당자 Mapping Table <br>*Linux kernel Log<br>Android platform Log<br>문제 해결 Labeling|
 |11/1~12/1|AI System 개발|AI Model <br>    - 기존 Accuracy보다 높은 수준 달성 <br>    - Model Optimization|
