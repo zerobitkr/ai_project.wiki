@@ -45,15 +45,9 @@
 > Log 분석은 가능한 맞는 IP 담당자를 할당해야 한다.
    * IP담당자 할당이 틀린 경우 다른 IP담당자로 재할당 해야 하므로 그만큼 문제 해결이 지연됨
 
-# 7. Project Task
-> Dataset 수집 및 자동화 구축
-   * IP-담당자 Mapping Table 입수
-   * 기존 누적되어 있는 Defect JIRA로 부터 Data 수집
-      -  
-
-# 8. 주요 Milestone
+# 7. Project Milestone
 
 |목표|기간|해야 할일| 산출물|
 |---|---|---|---|
-|Dataset 수집 및 자동화 구축|10/4~10/31|- IP-담당자 Mapping Table 입수<br>- 기존 누적되어 있는 Defect JIRA로 부터 Data 수집|- (data)IP-담당자 Mapping Table <br>-(data)Linux kernel Log<br>- (data)Android platform Log<br>- (label)JIRA 첫번째 지정 담당자<br>- (label)JIRA 해결자|
-|11/1~12/1|AI System 개발|AI Model <br>    - 기존 Accuracy보다 높은 수준 달성 <br>    - Model Optimization|xxs|
+|Dataset 수집 및 자동화 구축|10/4~10/31|- IP-담당자 Mapping Table 입수<br>- 기존 누적되어 있는 Defect JIRA로 부터 Data 수집|-(data) IP-담당자 Mapping Table <br>-(data) Linux kernel Log<br>-(data) Android platform Log<br>-(label) JIRA 첫번째 지정 담당자<br>-(label) JIRA 해결자|
+|Model 개발|11/1~12/24|목표: 기존과 같거나 높은 정확도, 5분이내 추론<br>  - 다양한 Model 개발(GRU, LTSM, BERT 등등)<br>  - 최적화 (Adapter, Quantization)|- 최적화 Option을 포함 한 다수의 Model<br>- 다양한 Model들에 대한 비교 분석|
