@@ -49,5 +49,5 @@
 
 |목표|기간|해야 할일| 산출물|
 |---|---|---|---|
-|Dataset 수집|10/4~10/31|- IP-담당자 Mapping Table 입수<br>- Defect JIRA로 부터 Data 수집|-(data) IP-담당자 Mapping Table <br>-(data) Linux kernel Log<br>-(data) Android platform Log<br>-(label) JIRA 첫번째 지정 담당자<br>-(label) JIRA 해결자|
+|Dataset 수집|10/4~10/31|- IP-담당자 Mapping Table 입수<br>- Defect JIRA로 부터 Data 수집|-(data) IP-담당자 Mapping Table <br>-(data) Linux kernel Log<br>-(data) Android platform Log<br>-(label) JIRA 첫번째 지정 담당자<br>-(label) JIRA 최종 해결자|
 |Model 개발|11/1~12/24|- 목표: 기존과 같거나 높은 정확도, 5분이내 추론<br>  - 다양한 Model 개발(GRU, LTSM, BERT 등등)<br>  - 최적화 (Adapter, Quantization)|- 최적화 Option을 포함 한 다수의 Model<br>- 다양한 Model들에 대한 비교 분석|
