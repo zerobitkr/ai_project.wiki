@@ -45,14 +45,14 @@
 > Log 분석은 가능한 맞는 IP 담당자를 할당해야 한다.
    * IP담당자 할당이 틀린 경우 다른 IP담당자로 재할당 해야 하므로 그만큼 문제 해결이 지연됨
 
-# 7. Task
-## Dataset 수집
-|
+# 7. Project Task
+> Dataset 수집 자동화
+   * 
 |---|---|---|
 |Data|Defect 발생 후 Kernel Log 와 Android platform Log|하루 수십 건
 |Label|Defect
 
-## 
+>  
 
 # 8. 주요 Milestone
 
