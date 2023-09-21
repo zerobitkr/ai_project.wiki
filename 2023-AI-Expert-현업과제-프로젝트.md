@@ -4,7 +4,7 @@
 
 
 # 2. 조구성
-> 조장: 김은기 (S.LSI사업부 SW Engineering팀)
+> 조장: 김은기 (S.LSI사업부 SW Engineering팀)<br>
 > 조원: 권용주 (SAIT Machine Learning TU)
 
 
