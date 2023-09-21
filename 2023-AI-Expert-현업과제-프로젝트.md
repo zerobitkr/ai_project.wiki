@@ -54,6 +54,6 @@
 # 8. 주요 Milestone
 
 |목표|기간|해야 할일| 산출물|
-|---|---|---|
+|---|---|---|---|
 |Dataset 수집 및 자동화 구축|10/4~10/31|*IP-담당자 Mapping Table 입수<br>* 기존 누적되어 있는 Defect JIRA로 부터 Data 수집|*IP-담당자 Mapping Table <br>*Linux kernel Log<br>Android platform Log<br>문제 해결 Labeling|
-|11/1~12/1|AI System 개발|AI Model <br>    - 기존 Accuracy보다 높은 수준 달성 <br>    - Model Optimization|
+|11/1~12/1|AI System 개발|AI Model <br>    - 기존 Accuracy보다 높은 수준 달성 <br>    - Model Optimization|xxs|
