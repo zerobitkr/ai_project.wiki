@@ -6,3 +6,11 @@ sudo add-apt-repository ppa:cloudhan/liburcu6
 sudo apt update
 sudo apt install liburcu6
 ```
+
+필수 package
+```
+sudo apt install python3-pip
+pip install pandas
+pip install transformers
+pip install torch
+```
