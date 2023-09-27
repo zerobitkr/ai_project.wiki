@@ -1,12 +1,5 @@
 [WSL2 CUDA설치](https://www.lainyzine.com/ko/article/how-to-use-nvidia-gpu-cuda-on-wsl-linux/#wsl%EC%97%90%EC%84%9C-nvidia-%EA%B7%B8%EB%9E%98%ED%94%BD-%EC%B9%B4%EB%93%9C%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0-%EC%9C%84%ED%95%9C-%EC%A4%80%EB%B9%84)
 
-liburcu6 Error:
-```
-sudo add-apt-repository ppa:cloudhan/liburcu6
-sudo apt update
-sudo apt install liburcu6
-```
-
 필수 package
 ```
 sudo apt install python3-pip
@@ -26,8 +19,10 @@ sudo dpkg -i cuda-repo-wsl-ubuntu-11-4-local_11.4.0-1_amd64.deb
 sudo apt-key add /var/cuda-repo-wsl-ubuntu-11-4-local/7fa2af80.pub
 sudo apt-get update
 sudo apt-get -y install cuda
+```
 
-# if liburu6 error
+liburu6 관련 error 발생한 경우
+```
 sudo add-apt-repository ppa:cloudhan/liburcu6
 sudo apt update
 sudo apt install liburcu6
